@@ -1,0 +1,20 @@
+# Colônia de Férias Cromática — "6 Semanas, 6 Aventuras"
+
+Landing page estática (HTML + CSS + JS puro, sem build). Abra `index.html` no navegador ou publique a pasta em qualquer hospedagem estática.
+
+## Estrutura
+- `index.html` — conteúdo e seções
+- `css/styles.css` — sistema de design (tokens no `:root`)
+- `js/main.js` — loader, contagem regressiva, animações de rolagem, menu, formulário → WhatsApp
+- `assets/favicon.svg`
+
+## Antes de publicar (checklist)
+1. **WhatsApp**: troque `CONFIG.whatsapp` em `js/main.js` (DDI + DDD + número, só dígitos).
+2. **Prazo**: `CONFIG.prazo` já está em 30/11/2026 23:59 (Brasília).
+3. **Endereço e redes**: rodapé em `index.html` ("Rua Exemplo, 123…", links do Instagram/YouTube).
+4. **FAQ**: confirme faixa etária (4–12 anos), horários (8h–12h / 13h30–17h30) e lanche/almoço.
+5. **Desconto para irmãos**: se houver percentual fixo, inclua no banner e no FAQ.
+6. **Aventuras 03–06**: estão marcadas como "janeiro de 2027". Ajuste datas/temas ou remova se não houver continuação.
+7. **Fotos e vídeo**: troque os `<span class="media-ph">` da galeria por `<img>` e descomente o `<video>` na seção "Vamos brincar".
+8. **Depoimentos**: os 3 cards são modelos marcados como "Exemplo de depoimento" — substitua por depoimentos reais autorizados.
+9. **Estrutura da escola**: revise a lista (salas de música, estúdio, palco, ateliê & cozinha).

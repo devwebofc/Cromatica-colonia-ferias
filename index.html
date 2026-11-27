@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Colônia de Férias Cromática · 6 Semanas, 6 Aventuras</title>
+  <meta name="description" content="Colônia de férias da escola de música Cromática: música, teatro, dança, artes, culinária, gincanas e produção de vídeo todos os dias. Inscrições até 30/11/2026.">
+  <meta name="theme-color" content="#17171B">
+  <meta property="og:title" content="6 Semanas, 6 Aventuras · Colônia de Férias Cromática">
+  <meta property="og:description" content="Férias criativas, longe das telas. Inscrições até 30/11/2026, vagas limitadas.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Outfit:wght@300;400;500;600;700&family=Phudu:wght@300..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ===================== ÍCONES (sprite SVG) ===================== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo" viewBox="0 0 64 34">
+      <clipPath id="logo-clip"><path d="M2 32A30 30 0 0 1 62 32Z"/></clipPath>
+      <path d="M2 32A30 30 0 0 1 62 32Z" fill="#E3000B"/>
+      <g clip-path="url(#logo-clip)" stroke="#E1E2E8" stroke-width="2.2" fill="none" opacity=".9">
+        <path d="M-8 4 L32 32 L72 4"/>
+        <path d="M-8 -6 L32 22 L72 -6"/>
+        <path d="M-8 -16 L32 12 L72 -16"/>
+      </g>
+      <g stroke="#17171B" stroke-width="2.4" stroke-linecap="round" fill="none">
+        <path d="M32 13 L25 32 M32 13 L39 32 M32 13 V32"/>
+      </g>
+      <rect x="25.5" y="15.5" width="13" height="9" rx="1.2" fill="#FFFFFF" stroke="#17171B" stroke-width="2"/>
+    </symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="18" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="16" r="3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-theater" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h11v6a5.5 5.5 0 0 1-11 0z"/><path d="M6 7h.01M11 7h.01M6.5 11a3 3 0 0 0 4 0"/><path d="M14 9.5h7v5.5a5.5 5.5 0 0 1-9.6 3.6"/><path d="M16 13h.01M19 13h.01M16 17.5a3 3 0 0 1 3 0"/></g></symbol>
+    <symbol id="i-dance" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"/><path d="M5 9l5-1.5 4 1 4-3"/><path d="M11 8l1 6-4 7"/><path d="M12 14l5 2 1 5"/></g></symbol>
+    <symbol id="i-art" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 2-2s-1-1.6-1-2.6S14 15 15 15h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7" r="1.2"/><circle cx="15.5" cy="7.5" r="1.2"/></g></symbol>
+    <symbol id="i-cook" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14a4 4 0 1 1 1.8-7.6 4.5 4.5 0 0 1 8.4 0A4 4 0 1 1 18 14v7H6z"/><path d="M6 17.5h12"/></g></symbol>
+    <symbol id="i-games" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></g></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2.5"/><path d="M16 10.5l6-3.5v10l-6-3.5"/></g></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-whats" viewBox="0 0 24 24"><path d="M12 2.2a9.8 9.8 0 0 0-8.4 14.8L2.2 21.8l4.9-1.3A9.8 9.8 0 1 0 12 2.2zm0 1.8a8 8 0 1 1-4.2 14.8l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 0 1 12 4zm-3.3 4.1c-.2 0-.5 0-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.5 2.6 1 3.1.8 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4l-.6-.3-2-1c-.3-.1-.5-.1-.7.2l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6z" fill="currentColor"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></g></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></g></symbol>
+    <filter id="grain-filter"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ===================== LOADER ===================== -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <svg class="loader__logo"><use href="#logo"/></svg>
+    <div class="loader__word" data-text="CROMÁTICA">CROMÁTICA</div>
+    <p class="loader__sub">Colônia de Férias 2026</p>
+  </div>
+</div>
+
+<div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="container site-header__row">
+    <a class="brand" href="#topo" aria-label="Cromática, início">
+      <svg class="brand__logo" aria-hidden="true"><use href="#logo"/></svg>
+      <span class="brand__name">CROMÁTICA</span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#oficinas">Oficinas</a>
+      <a href="#aventuras">Aventuras</a>
+      <a href="#planos">Planos</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a class="nav__cta" href="#inscricao">Inscreva-se</a>
+    </nav>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav class="container menu__nav" aria-label="Menu">
+    <a href="#oficinas">Oficinas</a>
+    <a href="#aventuras">Aventuras</a>
+    <a href="#planos">Planos</a>
+    <a href="#duvidas">Dúvidas</a>
+    <a href="#inscricao">Inscrição</a>
+  </nav>
+  <div class="container menu__foot">
+    <a class="btn btn--sun" data-whats href="#">Falar no WhatsApp</a>
+    <button class="btn btn--ghost-light" id="menu-close">Fechar</button>
+  </div>
+</div>
+
+<main id="conteudo">
+
+<!-- ===================== 1. HERO ===================== -->
+<section class="hero" id="topo" aria-labelledby="hero-title">
+  <div class="container">
+    <div class="hero__top">
+      <p class="kicker"><span class="live-dot" aria-hidden="true"></span> Inscrições abertas até <strong>30/11/2026</strong></p>
+      <p class="kicker kicker--muted">Colônia de Férias · Escola de Música Cromática</p>
+    </div>
+
+    <h1 class="hero__title" id="hero-title">
+      <span class="hero__line" data-fit>6 Semanas</span>
+      <span class="hero__line hero__line--red" data-fit>6 Aventuras</span>
+    </h1>
+
+    <div class="hero__grid">
+      <div class="hero__copy">
+        <p class="lead">Férias criativas, longe das telas. Seu filho toca, canta, dança, atua, cozinha e grava o próprio filme — tudo num lugar seguro, com gente que ama ensinar.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary btn--lg" href="#inscricao">Garantir vaga agora <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--ghost btn--lg" data-whats href="#"><svg class="ico" aria-hidden="true"><use href="#i-whats"/></svg> Falar no WhatsApp</a>
+        </div>
+        <ul class="hero__facts" aria-label="Resumo">
+          <li><strong>07 → 18 DEZ</strong><span>primeira temporada</span></li>
+          <li><strong>Manhã ou tarde</strong><span>ou período integral</span></li>
+          <li><strong>Irmãos</strong><span>têm desconto especial</span></li>
+        </ul>
+      </div>
+
+      <aside class="countdown-card" aria-labelledby="cd-label">
+        <svg class="sticker" viewBox="0 0 200 200" aria-hidden="true">
+          <defs><path id="circle-path" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0"/></defs>
+          <text><textPath href="#circle-path">VAGAS LIMITADAS • VAGAS LIMITADAS • VAGAS LIMITADAS • </textPath></text>
+        </svg>
+        <p class="countdown-card__label" id="cd-label"><span class="live-dot" aria-hidden="true"></span> As inscrições fecham em</p>
+        <div class="countdown" data-countdown role="timer" aria-live="off">
+          <div><span data-cd="d">00</span><small>dias</small></div>
+          <div><span data-cd="h">00</span><small>horas</small></div>
+          <div><span data-cd="m">00</span><small>min</small></div>
+          <div><span data-cd="s">00</span><small>seg</small></div>
+        </div>
+        <p class="countdown-card__note" data-cd-note>Prazo final: 30 de novembro de 2026, às 23h59.</p>
+      </aside>
+    </div>
+  </div>
+  <div class="container"><div class="chroma-bar" aria-hidden="true"></div></div>
+</section>
+
+<!-- ===================== 2. SOBRE ===================== -->
+<section class="about section rise" id="sobre" aria-labelledby="sobre-title">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="h-section" id="sobre-title" data-reveal-words>Férias que soam diferente</h2>
+      <p class="section-head__aside">Duas semanas em dezembro para descobrir talentos, fazer amigos e voltar para casa cheio de histórias.</p>
+    </div>
+
+    <div class="about__grid">
+      <article class="verbete" aria-label="Definição">
+        <p class="verbete__word">co·lô·ni·a <em>de</em> fé·ri·as</p>
+        <p class="verbete__pron">/ko.ˈlo.ni.a dʒi ˈfɛ.ɾi.as/ · <em>substantivo feminino</em></p>
+        <ol class="verbete__list">
+          <li><span>Lugar onde as férias viram palco, ateliê, cozinha e set de filmagem.</span></li>
+          <li><span>Rotina leve e organizada, com horários certos e educadores atentos.</span></li>
+          <li><span><em>fig.</em> Aquele período que a criança vai lembrar o ano inteiro.</span></li>
+        </ol>
+      </article>
+
+      <div class="day">
+        <p class="kicker">— Um dia na colônia</p>
+        <ol class="day__list">
+          <li><span class="day__time">Chegada</span><span class="day__what">Acolhida e aquecimento musical</span></li>
+          <li><span class="day__time">1ª oficina</span><span class="day__what">Música, teatro, dança ou artes</span></li>
+          <li><span class="day__time">Lanche</span><span class="day__what">Pausa para recarregar a energia</span></li>
+          <li><span class="day__time">2ª oficina</span><span class="day__what">Culinária, vídeo ou ateliê</span></li>
+          <li><span class="day__time">Gincana</span><span class="day__what">Desafios em equipe e brincadeiras</span></li>
+          <li><span class="day__time">Saída</span><span class="day__what">Roda de conversa e entrega segura aos responsáveis</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 2b. OFICINAS (sticky stack) ===================== -->
+<section class="workshops section" id="oficinas" aria-labelledby="oficinas-title">
+  <div class="staff" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="container">
+    <div class="section-head section-head--light">
+      <h2 class="h-section" id="oficinas-title" data-reveal-words>Todo dia tem oficina</h2>
+      <p class="section-head__aside">Oito linguagens se revezam ao longo da semana. Ninguém fica parado — e ninguém fica de fora.</p>
+    </div>
+
+    <ol class="stack">
+      <li class="stack__card" style="--bg:#E3000B;--fg:#fff">
+        <span class="stack__num">01/</span>
+        <div class="stack__body">
+          <svg class="stack__icon" aria-hidden="true"><use href="#i-music"/></svg>
+          <h3>Música</h3>
+          <p>Percussão, canto, ritmo e os primeiros acordes. Em grupo, cada um encontra seu som.</p>
+        </div>
+      </li>
+      <li class="stack__card" style="--bg:#FFE600;--fg:#17171B">
+        <span class="stack__num">02/</span>
+        <div class="stack__body">
+          <svg class="stack__icon" aria-hidden="true"><use href="#i-theater"/></svg>
+          <h3>Teatro</h3>
+          <p>Jogos de improviso, personagens e cena. Ótimo para a timidez e para a imaginação.</p>
+        </div>
+      </li>
+      <li class="stack__card" style="--bg:#2E4BFF;--fg:#fff">
+        <span class="stack__num">03/</span>
+        <div class="stack__body">
+          <svg class="stack__icon" aria-hidden="true"><use href="#i-dance"/></svg>
+          <h3>Dança</h3>
+          <p>Coreografias divertidas e consciência do corpo, no ritmo de cada idade.</p>
+        </div>
+      </li>
+      <li class="stack__card" style="--bg:#1FC48D;--fg:#17171B">
+        <span class="stack__num">04/</span>
+        <div class="stack__body">
+          <svg class="stack__icon" aria-hidden="true"><use href="#i-art"/></svg>
+          <h3>Artes plásticas</h3>
+          <p>Tinta, colagem, argila e muita cor. A criança cria e leva a obra para casa.</p>
+        </div>
+      </li>
+      <li class="stack__card" style="--bg:#FF9A1F;--fg:#17171B">
+        <span class="stack__num">05/</span>
+        <div class="stack__body">
+          <svg class="stack__icon" aria-hidden="true"><use href="#i-cook"/></svg>
+          <h3>Culinária prática</h3>
+          <p>Receitas simples e seguras, mão na massa e o gostinho de “fui eu que fiz”.</p>
+        </div>
+      </li>
+      <li class="stack__card" style="--bg:#9A4DDB;--fg:#fff">
+        <span class="stack__num">06/</span>
+        <div class="stack__body">
+          <svg class="stack__icon" aria-hidden="true"><use href="#i-games"/></svg>
+          <h3>Gincanas</h3>
+          <p>Desafios em equipe que ensinam a combinar, torcer e comemorar juntos.</p>
+        </div>
+      </li>
+      <li class="stack__card" style="--bg:#F0386B;--fg:#fff">
+        <span class="stack__num">07/</span>
+        <div class="stack__body">
+          <svg class="stack__icon" aria-hidden="true"><use href="#i-video"/></svg>
+          <h3>Produção de vídeo</h3>
+          <p>Roteiro, câmera e ação! A turma grava um curta com a experiência de uma produtora de verdade.</p>
+        </div>
+      </li>
+      <li class="stack__card stack__card--ink" style="--bg:#FFFFFF;--fg:#17171B">
+        <span class="stack__num">08/</span>
+        <div class="stack__body">
+          <svg class="stack__icon" aria-hidden="true"><use href="#i-star"/></svg>
+          <h3>E muito mais</h3>
+          <p>Brincadeiras, contação de histórias e atividades recreativas extras entre uma oficina e outra.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== 2c. 6 AVENTURAS (rolagem horizontal) ===================== -->
+<section class="adventures" id="aventuras" aria-labelledby="aventuras-title">
+  <div class="adventures__sticky">
+    <h2 class="visually-hidden" id="aventuras-title">As 6 aventuras</h2>
+    <div class="adventures__track" id="adv-track">
+      <article class="adv" style="--bg:#17171B;--fg:#fff;--accent:#FFE600">
+        <svg class="adv__art" aria-hidden="true"><use href="#i-music"/></svg>
+        <div class="adv__inner">
+          <p class="kicker">Semana 01 · 07 a 11 de dezembro</p>
+          <span class="adv__num">01/</span>
+          <h3 class="adv__title">Expedição Sonora</h3>
+          <p class="adv__text">Uma viagem pelos sons do mundo: tambores, vozes e instrumentos feitos à mão.</p>
+        </div>
+      </article>
+      <article class="adv" style="--bg:#2E4BFF;--fg:#fff;--accent:#FFE600">
+        <svg class="adv__art" aria-hidden="true"><use href="#i-video"/></svg>
+        <div class="adv__inner">
+          <p class="kicker">Semana 02 · 14 a 18 de dezembro</p>
+          <span class="adv__num">02/</span>
+          <h3 class="adv__title">Luz, Câmera, Férias!</h3>
+          <p class="adv__text">A turma vira equipe de filmagem e encerra a temporada com uma sessão de cinema para as famílias.</p>
+        </div>
+      </article>
+      <article class="adv" style="--bg:#FFE600;--fg:#17171B;--accent:#E3000B">
+        <svg class="adv__art" aria-hidden="true"><use href="#i-star"/></svg>
+        <div class="adv__inner">
+          <p class="kicker">Semana 03 · janeiro de 2027</p>
+          <span class="adv__num">03/</span>
+          <h3 class="adv__title">Circo das Cores</h3>
+          <p class="adv__text">Malabares, palhaçaria e muita tinta para transformar a escola num picadeiro.</p>
+        </div>
+      </article>
+      <article class="adv" style="--bg:#E3000B;--fg:#fff;--accent:#FFE600">
+        <svg class="adv__art" aria-hidden="true"><use href="#i-cook"/></svg>
+        <div class="adv__inner">
+          <p class="kicker">Semana 04 · janeiro de 2027</p>
+          <span class="adv__num">04/</span>
+          <h3 class="adv__title">Chefs em Cena</h3>
+          <p class="adv__text">Receitas, histórias e um banquete preparado (e apresentado) pelas próprias crianças.</p>
+        </div>
+      </article>
+      <article class="adv" style="--bg:#1FC48D;--fg:#17171B;--accent:#17171B">
+        <svg class="adv__art" aria-hidden="true"><use href="#i-dance"/></svg>
+        <div class="adv__inner">
+          <p class="kicker">Semana 05 · janeiro de 2027</p>
+          <span class="adv__num">05/</span>
+          <h3 class="adv__title">Floresta Encantada</h3>
+          <p class="adv__text">Natureza, bichos e lendas brasileiras viram dança, música e cenário.</p>
+        </div>
+      </article>
+      <article class="adv" style="--bg:#9A4DDB;--fg:#fff;--accent:#FFE600">
+        <svg class="adv__art" aria-hidden="true"><use href="#i-theater"/></svg>
+        <div class="adv__inner">
+          <p class="kicker">Semana 06 · janeiro de 2027</p>
+          <span class="adv__num">06/</span>
+          <h3 class="adv__title">Grande Show Final</h3>
+          <p class="adv__text">Tudo o que aprendemos sobe ao palco num espetáculo feito para os pais aplaudirem de pé.</p>
+        </div>
+      </article>
+    </div>
+    <div class="adventures__progress" aria-hidden="true"><span id="adv-progress"></span></div>
+    <p class="adventures__hint" aria-hidden="true">Role para viajar →</p>
+  </div>
+</section>
+
+<!-- ===================== 3. BENEFÍCIOS ===================== -->
+<section class="benefits section section--impact rise" id="beneficios" aria-labelledby="beneficios-title">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="container">
+    <div class="section-head section-head--light">
+      <h2 class="h-section" id="beneficios-title" data-reveal-words>Bom para os filhos. Tranquilo para os pais.</h2>
+    </div>
+
+    <div class="benefits__grid">
+      <ol class="benefit-list">
+        <li>
+          <span class="benefit-list__num">01/</span>
+          <div><h3>Criatividade em ação</h3><p>Arte, música e expressão estimulam a autoestima, a concentração e o pensamento criativo.</p></div>
+        </li>
+        <li>
+          <span class="benefit-list__num">02/</span>
+          <div><h3>Novos amigos</h3><p>Atividades em grupo ensinam a dividir, cooperar e se comunicar — sem tela no meio.</p></div>
+        </li>
+        <li>
+          <span class="benefit-list__num">03/</span>
+          <div><h3>Ambiente seguro</h3><p>Tudo acontece dentro da escola, com equipe de educadores, entrada controlada e entrega apenas a responsáveis autorizados.</p></div>
+        </li>
+        <li>
+          <span class="benefit-list__num">04/</span>
+          <div><h3>Do seu jeito</h3><p>Manhã, tarde ou integral; um dia avulso ou a semana inteira. A colônia cabe na rotina da família.</p></div>
+        </li>
+      </ol>
+
+      <div class="wheel-wrap" aria-hidden="true">
+        <div class="wheel-halo"></div>
+        <div class="wheel" id="wheel"></div>
+        <div class="wheel-center"><strong>8</strong><span>oficinas<br>por semana</span></div>
+      </div>
+    </div>
+
+    <ul class="stats">
+      <li><strong>6</strong><span>aventuras temáticas</span></li>
+      <li><strong>8</strong><span>linguagens artísticas</span></li>
+      <li><strong>2</strong><span>turnos à escolha</span></li>
+      <li><strong>0</strong><span>tempo de tela</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== 4. PLANOS ===================== -->
+<section class="plans section rise" id="planos" aria-labelledby="planos-title">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="h-section" id="planos-title" data-reveal-words>Escolha o pacote</h2>
+      <p class="section-head__aside">Valores por criança. Quanto mais dias, mais a aventura rende.</p>
+    </div>
+
+    <div class="plan-grid">
+      <article class="plan">
+        <header class="plan__head">
+          <p class="plan__tag">Avulso</p>
+          <h3 class="plan__name">Pacote diário</h3>
+          <p class="plan__turn">1 turno · manhã <em>ou</em> tarde</p>
+        </header>
+        <p class="plan__price"><small>R$</small>70<small>,00</small></p>
+        <p class="plan__per">por dia</p>
+        <ul class="plan__list">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Todas as oficinas do dia</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Ideal para experimentar</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Escolha as datas que quiser</li>
+        </ul>
+        <a class="btn btn--ghost plan__btn" href="#inscricao" data-plan="Pacote diário">Quero este</a>
+      </article>
+
+      <article class="plan">
+        <header class="plan__head">
+          <p class="plan__tag">5 dias</p>
+          <h3 class="plan__name">Semanal meio período</h3>
+          <p class="plan__turn">Manhã <em>ou</em> tarde</p>
+        </header>
+        <p class="plan__price"><small>R$</small>250<small>,00</small></p>
+        <p class="plan__per">R$ 50 por dia · <strong>economize R$ 100</strong></p>
+        <ul class="plan__list">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Uma aventura temática completa</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Rotina de segunda a sexta</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Apresentação no fim da semana</li>
+        </ul>
+        <a class="btn btn--ghost plan__btn" href="#inscricao" data-plan="Semanal meio período">Quero este</a>
+      </article>
+
+      <article class="plan plan--featured">
+        <p class="plan__badge">Mais vantajoso</p>
+        <header class="plan__head">
+          <p class="plan__tag">5 dias</p>
+          <h3 class="plan__name">Semanal integral</h3>
+          <p class="plan__turn">Manhã <em>+</em> tarde</p>
+        </header>
+        <p class="plan__price"><small>R$</small>400<small>,00</small></p>
+        <p class="plan__per">R$ 40 por turno · <strong>economize R$ 300</strong></p>
+        <ul class="plan__list">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Dobro de oficinas por dia</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Perfeito para quem trabalha</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Aventura temática completa</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Menor valor por turno</li>
+        </ul>
+        <a class="btn btn--sun plan__btn" href="#inscricao" data-plan="Semanal integral">Garantir vaga</a>
+      </article>
+
+      <article class="plan plan--blue">
+        <header class="plan__head">
+          <p class="plan__tag">30 dias</p>
+          <h3 class="plan__name">Pacote mensal</h3>
+          <p class="plan__turn">Todas as aventuras</p>
+        </header>
+        <p class="plan__price plan__price--text">Sob consulta</p>
+        <p class="plan__per">condições especiais</p>
+        <ul class="plan__list">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Melhor condição da temporada</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Meio período ou integral</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Atendimento personalizado</li>
+        </ul>
+        <a class="btn btn--light plan__btn" data-whats data-msg="Olá! Quero saber as condições do Pacote Mensal da Colônia de Férias." href="#"><svg class="ico" aria-hidden="true"><use href="#i-whats"/></svg> Consultar</a>
+      </article>
+    </div>
+
+    <aside class="siblings" aria-labelledby="irmaos-title">
+      <div class="siblings__badge" aria-hidden="true"><span>Desconto</span><strong>2+</strong><span>irmãos</span></div>
+      <div class="siblings__copy">
+        <p class="kicker">— Oferta especial</p>
+        <h3 id="irmaos-title">Trouxe o irmão? Ganhou desconto.</h3>
+        <p>Inscrevendo dois ou mais irmãos, a família ganha um desconto exclusivo em todos os pacotes. Diversão em dobro, economia também.</p>
+      </div>
+      <a class="btn btn--sun btn--lg" data-whats data-msg="Olá! Quero inscrever irmãos na Colônia de Férias e saber sobre o desconto." href="#">Calcular meu desconto</a>
+    </aside>
+  </div>
+</section>
+
+<!-- ===================== 5. PROVA SOCIAL ===================== -->
+<section class="expand" id="edicoes" aria-labelledby="edicoes-title">
+  <div class="expand__sticky">
+    <h2 class="expand__phrase" id="edicoes-title">
+      <span class="expand__word expand__word--l">Vamos</span>
+      <span class="expand__media" id="expand-media">
+        <!-- Troque o placeholder por um vídeo da edição anterior:
+             <video src="assets/colonia.mp4" autoplay muted loop playsinline></video> -->
+        <span class="media-ph media-ph--video" aria-hidden="true"><span class="grain"></span></span>
+        <span class="expand__label"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg> Vídeo da última edição</span>
+      </span>
+      <span class="expand__word expand__word--r">Brincar</span>
+    </h2>
+  </div>
+</section>
+
+<section class="gallery section" aria-labelledby="galeria-title">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="h-section" id="galeria-title" data-reveal-words>Quem vem, volta</h2>
+      <p class="section-head__aside">Momentos das edições anteriores e a estrutura que recebe seu filho.</p>
+    </div>
+
+    <!-- Para usar fotos reais, troque cada <span class="media-ph"> por <img src="..." alt="descrição"> -->
+    <div class="gallery__grid">
+      <figure class="photo photo--a"><span class="media-ph" style="--c:#E3000B"><span class="grain"></span></span><figcaption>Oficina de percussão</figcaption></figure>
+      <figure class="photo photo--b"><span class="media-ph" style="--c:#2E4BFF"><span class="grain"></span></span><figcaption>Ensaio do show final</figcaption></figure>
+      <figure class="photo photo--c"><span class="media-ph" style="--c:#1FC48D"><span class="grain"></span></span><figcaption>Ateliê de artes</figcaption></figure>
+      <figure class="photo photo--d"><span class="media-ph" style="--c:#FF9A1F"><span class="grain"></span></span><figcaption>Culinária prática</figcaption></figure>
+      <figure class="photo photo--e"><span class="media-ph" style="--c:#9A4DDB"><span class="grain"></span></span><figcaption>Set de filmagem</figcaption></figure>
+    </div>
+
+    <ul class="structure" aria-label="Estrutura da escola">
+      <li><span class="structure__name">Salas de música</span><span class="structure__info">instrumentos para todas as idades</span></li>
+      <li><span class="structure__name">Estúdio</span><span class="structure__info">gravação de áudio e vídeo</span></li>
+      <li><span class="structure__name">Palco</span><span class="structure__info">ensaios e apresentações</span></li>
+      <li><span class="structure__name">Ateliê &amp; cozinha</span><span class="structure__info">espaços preparados para crianças</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="testimonials section rise" aria-labelledby="depo-title">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="h-section" id="depo-title" data-reveal-words>O que dizem os pais</h2>
+      <p class="section-head__aside">Espaço para depoimentos reais de famílias das edições anteriores.</p>
+    </div>
+    <!-- Substitua os textos abaixo por depoimentos reais (com autorização das famílias). -->
+    <div class="quotes">
+      <figure class="quote" style="--c:#FFE600;--fg:#17171B">
+        <p class="quote__tag">Exemplo de depoimento</p>
+        <blockquote>“Escreva aqui o depoimento de um responsável sobre a experiência do filho na colônia.”</blockquote>
+        <figcaption><strong>Nome do responsável</strong><span>Mãe/pai de aluno, 8 anos</span></figcaption>
+      </figure>
+      <figure class="quote" style="--c:#E3000B;--fg:#fff">
+        <p class="quote__tag">Exemplo de depoimento</p>
+        <blockquote>“Use frases curtas que falem de segurança, organização e alegria das crianças.”</blockquote>
+        <figcaption><strong>Nome do responsável</strong><span>Mãe/pai de aluno, 6 anos</span></figcaption>
+      </figure>
+      <figure class="quote" style="--c:#2E4BFF;--fg:#fff">
+        <p class="quote__tag">Exemplo de depoimento</p>
+        <blockquote>“Três depoimentos variados funcionam bem: um sobre criatividade, um sobre amizade e um sobre confiança.”</blockquote>
+        <figcaption><strong>Nome do responsável</strong><span>Mãe/pai de aluno, 10 anos</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 6. FAQ ===================== -->
+<section class="faq section" id="duvidas" aria-labelledby="faq-title">
+  <div class="container faq__grid">
+    <div class="faq__head">
+      <h2 class="h-section" id="faq-title" data-reveal-words>Perguntas frequentes</h2>
+      <p>Não achou sua dúvida? <a data-whats href="#">Chame no WhatsApp</a> — respondemos rapidinho.</p>
+    </div>
+    <div class="faq__list">
+      <details>
+        <summary>Qual a faixa etária?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p>A colônia é para crianças de <strong>4 a 12 anos</strong>. As turmas são divididas por idade, e cada oficina é adaptada para a fase de cada grupo.</p>
+      </details>
+      <details>
+        <summary>Quais são os horários dos turnos?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p><strong>Manhã:</strong> das 8h às 12h. <strong>Tarde:</strong> das 13h30 às 17h30. No período integral, a criança participa dos dois turnos.</p>
+      </details>
+      <details>
+        <summary>Tem lanche? E almoço?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p>Cada turno tem uma pausa para lanche. A criança pode trazer o lanche de casa — avise a equipe sobre alergias e restrições na inscrição. Para o integral, consulte as opções de almoço pelo WhatsApp.</p>
+      </details>
+      <details>
+        <summary>Como funciona o desconto para irmãos?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p>Ao inscrever dois ou mais irmãos, a família recebe um desconto exclusivo, válido para todos os pacotes. Fale com a gente pelo WhatsApp para calcular o valor do seu caso.</p>
+      </details>
+      <details>
+        <summary>Meu filho precisa saber música?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p>Não! A colônia é para todos. Não é preciso ter instrumento nem experiência — a escola fornece todo o material das oficinas.</p>
+      </details>
+      <details>
+        <summary>Posso escolher só alguns dias?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p>Pode. O pacote diário vale por um turno, em qualquer data da temporada. Para a semana completa, os pacotes semanais saem mais em conta.</p>
+      </details>
+      <details>
+        <summary>Como as crianças ficam seguras?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p>As atividades acontecem dentro da escola, com educadores acompanhando cada turma. A saída só é feita com os responsáveis cadastrados na inscrição.</p>
+      </details>
+      <details>
+        <summary>Até quando posso me inscrever?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p>As inscrições vão até <strong>30/11/2026</strong> ou até acabarem as vagas. A primeira temporada acontece de 07 a 18 de dezembro de 2026.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 7. CTA FINAL ===================== -->
+<section class="final section section--impact" id="inscricao" aria-labelledby="final-title">
+  <div class="container final__grid">
+    <div class="final__copy">
+      <p class="kicker"><span class="live-dot live-dot--light" aria-hidden="true"></span> Últimos dias de inscrição</p>
+      <h2 class="h-final" id="final-title">Garanta a vaga até 30/11</h2>
+      <div class="countdown countdown--inline" data-countdown aria-hidden="true">
+        <div><span data-cd="d">00</span><small>dias</small></div>
+        <div><span data-cd="h">00</span><small>horas</small></div>
+        <div><span data-cd="m">00</span><small>min</small></div>
+      </div>
+      <p>Preencha e continue a conversa no WhatsApp. A equipe confirma a vaga, tira dúvidas e envia os próximos passos.</p>
+    </div>
+
+    <form class="lead-form" id="lead-form" novalidate>
+      <div class="field">
+        <label for="f-nome">Seu nome</label>
+        <input id="f-nome" name="nome" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="f-tel">WhatsApp</label>
+        <input id="f-tel" name="telefone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(00) 00000-0000" required>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="f-crianca">Nome da criança</label>
+          <input id="f-crianca" name="crianca" required>
+        </div>
+        <div class="field field--sm">
+          <label for="f-idade">Idade</label>
+          <input id="f-idade" name="idade" type="number" min="3" max="14" inputmode="numeric" required>
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-plano">Pacote de interesse</label>
+        <select id="f-plano" name="plano">
+          <option>Semanal integral</option>
+          <option>Semanal meio período</option>
+          <option>Pacote diário</option>
+          <option>Pacote mensal</option>
+          <option>Ainda não sei</option>
+        </select>
+      </div>
+      <label class="check"><input type="checkbox" name="irmaos"> <span>Quero inscrever irmãos (desconto especial)</span></label>
+      <p class="form-error" id="form-error" role="alert" hidden>Preencha os campos para continuar.</p>
+      <button class="btn btn--primary btn--lg" type="submit">Quero minha vaga <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== RODAPÉ ===================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <svg class="brand__logo" aria-hidden="true"><use href="#logo"/></svg>
+        <div>
+          <p class="brand__name">CROMÁTICA</p>
+          <p class="site-footer__slogan">Escola de música · Colônia de férias 2026</p>
+        </div>
+      </div>
+      <address class="site-footer__info">
+        <p><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg> Rua Exemplo, 123 · Bairro · Cidade/UF</p>
+        <p><svg class="ico" aria-hidden="true"><use href="#i-whats"/></svg> <a data-whats href="#">WhatsApp da escola</a></p>
+      </address>
+      <ul class="site-footer__social" aria-label="Redes sociais">
+        <li><a href="https://instagram.com/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-insta"/></svg> Instagram</a></li>
+        <li><a href="https://youtube.com/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-youtube"/></svg> YouTube</a></li>
+      </ul>
+    </div>
+    <p class="site-footer__giant" aria-hidden="true">Cromática</p>
+    <div class="chroma-bar chroma-bar--thin" aria-hidden="true"></div>
+    <div class="site-footer__bottom">
+      <p>© 2026 Cromática · Todos os direitos reservados</p>
+      <p><a href="#topo">Voltar ao topo ↑</a></p>
+    </div>
+  </div>
+</footer>
+
+<a class="whats-float" data-whats href="#" aria-label="Falar no WhatsApp">
+  <svg aria-hidden="true"><use href="#i-whats"/></svg>
+  <span>Dúvidas? Chama aqui</span>
+</a>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
