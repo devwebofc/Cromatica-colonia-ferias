@@ -3,7 +3,7 @@
    ========================================================= */
 const CONFIG = {
   // Número do WhatsApp com DDI + DDD, só dígitos. Ex.: 5511999998888
-  whatsapp: '5500000000000',
+  whatsapp: '553430992622', // (34) 3099-2622
   mensagemPadrao: 'Olá! Quero saber mais sobre a Colônia de Férias "6 Semanas, 6 Aventuras".',
   // Fim das inscrições (horário de Brasília)
   prazo: '2026-11-30T23:59:59-03:00',
@@ -131,8 +131,6 @@ const CONFIG = {
   const wheel = $('#wheel');
   const expand = $('#edicoes');
   const media = $('#expand-media .media-ph--video');
-  const floatBtn = $('.whats-float');
-  const hero = $('.hero');
 
   const clamp01 = (v) => Math.min(1, Math.max(0, v));
   const sectionProgress = (el) => {
@@ -147,8 +145,6 @@ const CONFIG = {
     const doc = document.documentElement;
     const max = doc.scrollHeight - window.innerHeight;
     bar.style.transform = `scaleX(${max > 0 ? window.scrollY / max : 0})`;
-
-    floatBtn.classList.toggle('is-visible', hero.getBoundingClientRect().bottom < window.innerHeight * 0.4);
 
     if (reduce) return;
 
@@ -185,6 +181,49 @@ const CONFIG = {
     })
   );
 
+  /* ---------- Formulário: várias crianças ---------- */
+  const kidsList = $('#kids-list');
+  const kidsNote = $('#kids-note');
+  const addBtn = $('#kid-add');
+  const MAX_KIDS = 6;
+  const renumberKids = () => {
+    const kids = $$('.kid', kidsList);
+    kids.forEach((kid, i) => {
+      const n = i + 1;
+      const [nome, idade] = $$('input', kid);
+      const [lNome, lIdade] = $$('label', kid);
+      nome.id = `kid-nome-${n}`;
+      lNome.htmlFor = nome.id;
+      lNome.textContent = `Nome da criança ${n}`;
+      idade.id = `kid-idade-${n}`;
+      lIdade.htmlFor = idade.id;
+      const del = $('.kid__remove', kid);
+      if (del) del.setAttribute('aria-label', `Remover criança ${n}`);
+    });
+    kidsNote.hidden = kids.length < 2;
+    addBtn.hidden = kids.length >= MAX_KIDS;
+  };
+  addBtn.addEventListener('click', () => {
+    const kid = $('.kid', kidsList).cloneNode(true);
+    $$('input', kid).forEach((i) => {
+      i.value = '';
+      i.removeAttribute('aria-invalid');
+    });
+    const del = document.createElement('button');
+    del.type = 'button';
+    del.className = 'kid__remove';
+    del.innerHTML = '<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg>';
+    del.addEventListener('click', () => {
+      kid.remove();
+      renumberKids();
+      addBtn.focus();
+    });
+    kid.appendChild(del);
+    kidsList.appendChild(kid);
+    renumberKids();
+    $('input', kid).focus();
+  });
+
   /* ---------- Formulário → WhatsApp ---------- */
   const form = $('#lead-form');
   const err = $('#form-error');
@@ -202,14 +241,18 @@ const CONFIG = {
       required.find((f) => f.getAttribute('aria-invalid') === 'true')?.focus();
       return;
     }
-    const data = new FormData(form);
+    const kids = $$('.kid', kidsList).map((kid) => {
+      const [nome, idade] = $$('input', kid);
+      return `• ${nome.value.trim()} (${idade.value} anos)`;
+    });
     const msg = [
-      'Olá! Quero garantir uma vaga na Colônia de Férias "6 Semanas, 6 Aventuras".',
-      `Responsável: ${data.get('nome')}`,
-      `WhatsApp: ${data.get('telefone')}`,
-      `Criança: ${data.get('crianca')} (${data.get('idade')} anos)`,
-      `Pacote: ${data.get('plano')}`,
-      data.get('irmaos') ? 'Quero inscrever irmãos e saber do desconto.' : '',
+      'Olá! Quero garantir vaga na Colônia de Férias "6 Semanas, 6 Aventuras".',
+      `Responsável: ${$('#f-nome').value.trim()}`,
+      `WhatsApp: ${$('#f-tel').value.trim()}`,
+      kids.length > 1 ? `Crianças (${kids.length}):` : 'Criança:',
+      ...kids,
+      `Pacote: ${planSelect.value}`,
+      kids.length > 1 ? 'São irmãos: gostaria de saber do desconto especial.' : '',
     ]
       .filter(Boolean)
       .join('\n');

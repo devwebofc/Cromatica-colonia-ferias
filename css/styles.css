@@ -354,22 +354,27 @@ button, input, select { font: inherit; color: inherit; }
 }
 .adv__inner {
   width: min(1280px, 100% - 2.5rem); margin: 0 auto; position: relative;
-  display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto auto; column-gap: clamp(1rem, 4vw, 4rem);
+  display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(1.5rem, 4vw, 4rem); align-items: center;
 }
-.adv__inner .kicker { grid-column: 1 / -1; margin-bottom: 1.5rem; }
+.adv__copy { display: grid; grid-template-columns: auto 1fr; column-gap: clamp(1rem, 2.5vw, 2rem); align-items: end; }
+.adv__copy .kicker { grid-column: 1 / -1; margin-bottom: 1.2rem; }
 .adv__num {
-  grid-row: 2 / 4; font-family: var(--f-display); font-weight: 900; color: var(--accent);
-  font-size: clamp(5rem, 17vw, 16rem); line-height: .78; letter-spacing: -0.04em;
+  font-family: var(--f-display); font-weight: 900; color: var(--accent);
+  font-size: clamp(4rem, 11vw, 10rem); line-height: .78; letter-spacing: -0.04em;
 }
-.adv__title { font-size: clamp(2.8rem, 9vw, 9rem); max-width: 10ch; align-self: end; }
-.adv__text { font-weight: 500; font-size: clamp(1.05rem, 1.8vw, 1.4rem); max-width: 34ch; margin-top: 1.4rem; }
-.adv__art {
-  position: absolute; right: 6vw; top: 50%; transform: translateY(-50%) rotate(-8deg);
-  width: min(34vw, 60vh); height: min(34vw, 60vh); color: var(--accent); opacity: .9; stroke-width: 1;
+.adv__title { font-size: clamp(2.2rem, 4.8vw, 5rem); max-width: 12ch; }
+.adv__text { grid-column: 1 / -1; font-weight: 500; font-size: clamp(1.02rem, 1.5vw, 1.25rem); max-width: 40ch; margin-top: 1.4rem; }
+.adv__figure {
+  margin: 0; border-radius: 2rem; overflow: hidden; transform: rotate(2deg);
+  box-shadow: 0 1.5rem 3.5rem rgba(0,0,0,.3), inset 0 0 0 1px rgba(255,255,255,.1);
+  transition: transform .5s var(--ease-in);
 }
+.adv:nth-child(even) .adv__figure { transform: rotate(-2deg); }
+.adv__figure:hover { transform: rotate(0) scale(1.03); }
+.adv__figure img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
 .adventures__progress { position: absolute; left: 1.25rem; right: 1.25rem; bottom: 2rem; height: 4px; background: rgba(127,127,127,.3); border-radius: 4px; overflow: hidden; }
 .adventures__progress span { display: block; height: 100%; background: var(--red); transform-origin: 0 50%; transform: scaleX(0); }
-.adventures__hint { position: absolute; right: 1.25rem; bottom: 2.8rem; font-weight: 600; font-size: .9rem; color: var(--white); mix-blend-mode: difference; }
+.adventures__hint { position: absolute; left: 1.25rem; bottom: 2.8rem; font-weight: 600; font-size: .9rem; color: var(--white); mix-blend-mode: difference; }
 
 /* =========================================================
    3. BENEFÍCIOS
@@ -630,16 +635,45 @@ button, input, select { font: inherit; color: inherit; }
 
 /* ---------- WhatsApp flutuante ---------- */
 .whats-float {
-  position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 90;
-  display: inline-flex; align-items: center; gap: .6rem; text-decoration: none;
-  background: var(--green); color: var(--ink); font-weight: 600; border-radius: 999px;
-  padding: .75rem 1.3rem .75rem .8rem; box-shadow: 0 1rem 2.2rem rgba(23,23,27,.3);
+  position: fixed; right: max(1.25rem, env(safe-area-inset-right)); bottom: max(1.25rem, env(safe-area-inset-bottom));
+  z-index: 90; display: inline-flex; align-items: center; gap: .65rem; text-decoration: none;
+  background: #25D366; color: var(--white); font-weight: 600; border-radius: 999px;
+  padding: .5rem 1.3rem .5rem .5rem; box-shadow: 0 1rem 2.2rem rgba(23,23,27,.3);
   transition: transform .3s var(--ease-in), background-color .2s;
-  transform: translateY(160%);
 }
-.whats-float.is-visible { transform: none; }
-.whats-float:hover { background: var(--sun); }
-.whats-float svg { width: 2.1rem; height: 2.1rem; }
+.whats-float::before {
+  content: ""; position: absolute; left: .5rem; top: 50%; width: 2.8rem; height: 2.8rem; margin-top: -1.4rem;
+  border-radius: 50%; animation: whats-ring 2.2s infinite; pointer-events: none;
+}
+.whats-float__icon { width: 2.8rem; height: 2.8rem; border-radius: 50%; display: grid; place-items: center; background: rgba(0,0,0,.12); }
+.whats-float__icon svg { width: 1.8rem; height: 1.8rem; }
+.whats-float:hover { background: #1EBE5A; transform: translateY(-3px); }
+@keyframes whats-ring {
+  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, .6); }
+  70% { box-shadow: 0 0 0 1rem rgba(37, 211, 102, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+/* ---------- Crianças no formulário ---------- */
+.kids { border: 0; padding: 0; margin: 0; display: grid; gap: 1rem; min-width: 0; }
+.kids legend { font-weight: 600; font-size: .9rem; padding: 0; margin-bottom: .6rem; }
+.kids legend small { font-weight: 500; opacity: .8; }
+.kids__list { display: grid; gap: 1.2rem; }
+.kid { display: grid; grid-template-columns: 1fr 6rem auto; gap: 1rem; align-items: end; }
+.kid__remove {
+  width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 0; cursor: pointer; display: grid; place-items: center;
+  background: rgba(23,23,27,.25); color: var(--white); transition: background-color .2s;
+}
+.kid__remove:hover { background: var(--ink); }
+.kid__remove .ico { transform: rotate(45deg); }
+.kids__add {
+  justify-self: start; display: inline-flex; align-items: center; gap: .5rem; cursor: pointer;
+  background: transparent; border: 0; border-radius: 999px; padding: .6rem 1.1rem; color: var(--white);
+  font-weight: 600; box-shadow: inset 0 0 0 2px rgba(255,255,255,.7); transition: background-color .2s, color .2s;
+}
+.kids__add:hover { background: var(--white); color: var(--red); }
+.kids__add[hidden] { display: none; }
+.kids__note { background: var(--sun); color: var(--ink); font-weight: 600; padding: .55rem 1rem; border-radius: .8rem; justify-self: start; }
 
 /* =========================================================
    RESPONSIVO
@@ -662,7 +696,6 @@ button, input, select { font: inherit; color: inherit; }
   .wheel-wrap { width: min(80%, 22rem); }
   .siblings { grid-template-columns: 1fr; justify-items: start; }
   .siblings__badge { width: 6.5rem; }
-  .adv__art { width: 40vw; height: 40vw; top: auto; bottom: 14vh; transform: rotate(-8deg); opacity: .35; }
   .quotes { grid-template-columns: 1fr; }
   .quote:nth-child(n) { transform: none; }
   .gallery__grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 11rem; }
@@ -670,8 +703,12 @@ button, input, select { font: inherit; color: inherit; }
   .photo--b, .photo--e { grid-column: span 2; }
   .photo--c, .photo--d { grid-column: span 1; }
   .faq__head { position: static; }
-  .adv__inner { grid-template-columns: 1fr; }
-  .adv__num { grid-row: auto; margin-bottom: 1rem; }
+  .adv__inner { grid-template-columns: 1fr; gap: 1.2rem; align-content: center; }
+  .adv__figure { order: -1; width: min(100%, 26rem, 52svh); }
+  .adv__copy .kicker { margin-bottom: .6rem; }
+  .adv__num { font-size: clamp(3rem, 14vw, 5rem); }
+  .adv__title { font-size: clamp(1.9rem, 8vw, 3rem); }
+  .adv__text { margin-top: .8rem; font-size: 1rem; }
   .expand { height: 200vh; --w: calc(24vw + var(--p) * 76vw); --h: calc(16vw + var(--p) * (100svh - 16vw)); }
 }
 
@@ -683,8 +720,11 @@ button, input, select { font: inherit; color: inherit; }
   .countdown--inline { gap: 1.2rem; }
   .field-row { grid-template-columns: 1fr 5rem; }
   .day__list li { grid-template-columns: 1fr; gap: .1rem; }
-  .whats-float span { display: none; }
-  .whats-float { padding: .8rem; }
+  .whats-float__label { display: none; }
+  .final { padding-bottom: 7rem; }
+  .site-footer { padding-bottom: 6rem; }
+  .whats-float { padding: .45rem; }
+  .kid { grid-template-columns: 1fr 4.5rem auto; gap: .7rem; }
   .lead-form .btn { width: 100%; }
   .faq details p { padding-right: 0; }
   .expand { --w: calc(64vw + var(--p) * 36vw); --h: calc(36vw + var(--p) * (100svh - 36vw)); }

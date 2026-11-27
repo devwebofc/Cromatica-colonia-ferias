@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <rect width="480" height="360" fill="#17171B"/>
+  <g opacity=".35"><path d="M110 0 L40 290 H200Z" fill="#FFE600"/><path d="M370 0 L280 290 H440Z" fill="#FFE600"/></g>
+  <g transform="translate(240 190)">
+    <path d="M-110 0 a110 110 0 0 1 220 0z" fill="#E3000B"/>
+    <path d="M-96 0 a96 96 0 0 1 22 -61 L0 0z" fill="#FF5A1F"/>
+    <path d="M-74 -61 a96 96 0 0 1 49 -32 L0 0z" fill="#FF9A1F"/>
+    <path d="M-25 -93 a96 96 0 0 1 50 0 L0 0z" fill="#FFE600"/>
+    <path d="M25 -93 a96 96 0 0 1 49 32 L0 0z" fill="#1FC48D"/>
+    <path d="M74 -61 a96 96 0 0 1 22 61 L0 0z" fill="#2E4BFF"/>
+    <circle r="30" fill="#17171B"/>
+  </g>
+  <rect x="0" y="0" width="480" height="40" fill="#B3000A"/>
+  <path d="M0 40 q30 20 60 0 q30 20 60 0 q30 20 60 0 q30 20 60 0 q30 20 60 0 q30 20 60 0 q30 20 60 0 q30 20 60 0 v-6 h-480z" fill="#B3000A"/>
+  <path d="M0 0 h95 q-30 120 10 300 h-105z" fill="#E3000B"/>
+  <path d="M480 0 h-95 q30 120 -10 300 h105z" fill="#E3000B"/>
+  <g stroke="#B3000A" stroke-width="4" fill="none"><path d="M30 0 q-8 150 10 300 M60 0 q-12 150 12 300"/><path d="M450 0 q8 150 -10 300 M420 0 q12 150 -12 300"/></g>
+  <rect x="0" y="290" width="480" height="70" fill="#7A4A1E"/>
+  <rect x="0" y="290" width="480" height="10" fill="#FFE600"/>
+  <g fill="#FFE600">
+    <circle cx="170" cy="225" r="14"/><path d="M150 290 q0 -50 20 -50 q20 0 20 50z"/>
+    <circle cx="240" cy="215" r="15"/><path d="M218 290 q0 -58 22 -58 q22 0 22 58z"/><path d="M226 245 l-30 -30 M254 245 l30 -30" stroke="#FFE600" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="310" cy="225" r="14"/><path d="M290 290 q0 -50 20 -50 q20 0 20 50z"/>
+  </g>
+  <g fill="#FFE600"><path d="M130 90 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6z"/><path d="M350 80 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5z"/><path d="M240 50 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/></g>
+  <g fill="#fff"><path d="M105 180 v34 a10 8 0 1 1 -5 -6 v-28z"/><path d="M370 170 v34 a10 8 0 1 1 -5 -6 v-28 l22 -4 v6z"/></g>
+</svg>

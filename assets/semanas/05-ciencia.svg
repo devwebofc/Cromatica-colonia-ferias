@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <rect width="480" height="360" fill="#14123A"/>
+  <g fill="#fff"><circle cx="40" cy="40" r="2"/><circle cx="130" cy="80" r="1.6"/><circle cx="230" cy="30" r="2"/><circle cx="320" cy="120" r="1.6"/><circle cx="450" cy="50" r="2"/><circle cx="70" cy="160" r="1.6"/><circle cx="200" cy="140" r="1.6"/></g>
+  <g fill="#FFE600"><circle cx="280" cy="60" r="2.5"/><circle cx="100" cy="30" r="2.5"/></g>
+  <g transform="translate(110 110)">
+    <circle r="50" fill="#FF9A1F"/>
+    <path d="M-38 -18 q38 10 76 -6 M-46 10 q46 10 92 -4" stroke="#E3000B" stroke-width="6" fill="none" opacity=".6"/>
+    <ellipse rx="86" ry="18" fill="none" stroke="#FFE600" stroke-width="7" transform="rotate(-18)"/>
+  </g>
+  <g transform="translate(360 150) rotate(30)">
+    <path d="M0 -80 q30 30 30 90 h-60 q0 -60 30 -90z" fill="#fff" stroke="#17171B" stroke-width="5"/>
+    <circle cy="-20" r="13" fill="#14B8C4" stroke="#17171B" stroke-width="5"/>
+    <path d="M-30 10 l-22 30 h22z M30 10 l22 30 h-22z" fill="#E3000B" stroke="#17171B" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M-18 12 q18 60 36 0z" fill="#FFE600"/><path d="M-10 12 q10 38 20 0z" fill="#FF5A1F"/>
+  </g>
+  <path d="M0 300 Q120 270 240 295 T480 285 V360 H0Z" fill="#9BD62F"/>
+  <g transform="translate(140 228)" fill="#1FC48D" stroke="#17171B" stroke-width="5" stroke-linejoin="round">
+    <path d="M0 50 q0 -40 50 -40 q30 0 45 -40 q8 -22 28 -22 q22 0 22 16 q0 10 -16 10 q-12 0 -16 14 q-12 50 -30 70 h-20 v20 h-14 v-20 h-30 v20 h-14 v-20 q-40 6 -70 -4 q40 0 56 -4z"/>
+    <circle cx="140" cy="-28" r="3" fill="#17171B" stroke="none"/>
+  </g>
+  <g transform="translate(395 285)">
+    <rect x="-28" y="-30" width="56" height="44" rx="10" fill="#B9B9C4" stroke="#17171B" stroke-width="5"/>
+    <circle cx="-12" cy="-10" r="7" fill="#FFE600"/><circle cx="12" cy="-10" r="7" fill="#FFE600"/>
+    <path d="M-10 4 h20" stroke="#17171B" stroke-width="4" stroke-linecap="round"/>
+    <path d="M0 -30 v-16" stroke="#17171B" stroke-width="4"/><circle cy="-50" r="6" fill="#E3000B"/>
+    <rect x="-22" y="14" width="44" height="32" rx="6" fill="#2E4BFF" stroke="#17171B" stroke-width="5"/>
+  </g>
+</svg>
