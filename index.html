@@ -42,6 +42,8 @@
     <symbol id="i-video" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2.5"/><path d="M16 10.5l6-3.5v10l-6-3.5"/></g></symbol>
     <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
     <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></g></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></g></symbol>
     <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -102,7 +104,7 @@
 
 <!-- ===================== 1. HERO ===================== -->
 <section class="hero" id="topo" aria-labelledby="hero-title">
-  <div class="container">
+  <div class="container hero__layout">
     <div class="hero__top">
       <p class="kicker"><span class="live-dot" aria-hidden="true"></span> Inscrições abertas até <strong>30/11/2026</strong></p>
       <p class="kicker kicker--muted">Colônia de Férias · Escola de Música Cromática</p>
@@ -113,8 +115,7 @@
       <span class="hero__line hero__line--red" data-fit>6 Aventuras</span>
     </h1>
 
-    <div class="hero__grid">
-      <div class="hero__copy">
+    <div class="hero__copy">
         <p class="lead">Férias criativas, longe das telas. Seu filho toca, canta, dança, atua, cozinha e grava o próprio filme — tudo num lugar seguro, com gente que ama ensinar.</p>
         <div class="btn-row">
           <a class="btn btn--primary btn--lg" href="#inscricao">Garantir vaga agora <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -141,7 +142,17 @@
         </div>
         <p class="countdown-card__note" data-cd-note>Prazo final: 30 de novembro de 2026, às 23h59.</p>
       </aside>
-    </div>
+
+      <figure class="hero__video" id="hero-video" data-youtube="_mAAZ54bXBc">
+        <div class="hero__video-frame">
+          <!-- O iframe do YouTube é criado pelo js/main.js (vídeo mudo, em loop, sem controles) -->
+          <span class="hero__video-ph" aria-hidden="true"><svg class="ico"><use href="#i-play"/></svg></span>
+        </div>
+        <button class="hero__sound" type="button" aria-pressed="false">
+          <svg class="ico" aria-hidden="true"><use href="#i-sound"/></svg><span>Assistir com som</span>
+        </button>
+        <figcaption class="visually-hidden">Vídeo da Colônia de Férias Cromática</figcaption>
+      </figure>
   </div>
   <div class="container"><div class="chroma-bar" aria-hidden="true"></div></div>
 </section>

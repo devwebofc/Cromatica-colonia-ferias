@@ -23,6 +23,50 @@ const CONFIG = {
     a.rel = 'noopener';
   });
 
+  /* ---------- Vídeo do hero (YouTube Shorts) ---------- */
+  const heroVideo = $('#hero-video');
+  if (heroVideo) {
+    const id = heroVideo.dataset.youtube;
+    const frame = $('.hero__video-frame', heroVideo);
+    const soundBtn = $('.hero__sound', heroVideo);
+    const params = new URLSearchParams({
+      autoplay: reduce ? '0' : '1',
+      mute: '1',
+      loop: '1',
+      playlist: id,
+      controls: reduce ? '1' : '0',
+      playsinline: '1',
+      rel: '0',
+      modestbranding: '1',
+      enablejsapi: '1',
+    });
+    if (location.protocol.startsWith('http')) params.set('origin', location.origin);
+    const iframe = document.createElement('iframe');
+    iframe.src = `https://www.youtube-nocookie.com/embed/${id}?${params}`;
+    iframe.title = 'Vídeo da Colônia de Férias Cromática';
+    iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+    // O fundo colorido (.hero__video-ph) fica por baixo do iframe enquanto o vídeo carrega.
+    frame.appendChild(iframe);
+
+    const send = (func, args = []) =>
+      iframe.contentWindow?.postMessage(JSON.stringify({ event: 'command', func, args }), '*');
+    soundBtn.addEventListener('click', () => {
+      const on = soundBtn.getAttribute('aria-pressed') !== 'true';
+      if (on) {
+        send('unMute');
+        send('setVolume', [100]);
+        send('seekTo', [0, true]);
+        send('playVideo');
+      } else {
+        send('mute');
+      }
+      soundBtn.setAttribute('aria-pressed', String(on));
+      $('span', soundBtn).textContent = on ? 'Tirar o som' : 'Assistir com som';
+      $('use', soundBtn).setAttribute('href', on ? '#i-mute' : '#i-sound');
+    });
+  }
+
   /* ---------- Loader ---------- */
   const loader = $('#loader');
   const LOADER_MS = reduce ? 0 : 2200;
@@ -54,7 +98,8 @@ const CONFIG = {
     const longest = Math.max(...lines.map((l) => l.scrollWidth));
     const base = parseFloat(getComputedStyle(lines[0]).fontSize);
     const maxBySpace = window.innerHeight * 0.22;
-    const size = Math.min((base * width) / longest, maxBySpace, 272);
+    // 0.98: margem para o "overshoot" das letras e arredondamentos
+    const size = Math.min(((base * width) / longest) * 0.98, maxBySpace, 272);
     lines.forEach((l) => (l.style.fontSize = `${size}px`));
   };
   document.fonts?.ready.then(fitLines);
@@ -172,6 +217,48 @@ const CONFIG = {
     requestTick();
   });
   onScroll();
+
+  /* ---------- WhatsApp flutuante: nunca cobre preços, botões ou campos ---------- */
+  const floatBtn = $('.whats-float');
+  if (floatBtn) {
+    // 1) Zonas onde a página já tem CTA próprio: o botão sai de cena.
+    const zones = new Set();
+    if ('IntersectionObserver' in window) {
+      const zio = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((en) => (en.isIntersecting ? zones.add(en.target) : zones.delete(en.target)));
+          checkFloat();
+        },
+        { rootMargin: '0px 0px -10% 0px' }
+      );
+      [$('#lead-form'), $('.site-footer')].forEach((el) => el && zio.observe(el));
+    }
+    // 2) Fora dessas zonas: se algo importante passar por baixo do botão, ele se esconde.
+    const important = $$('.btn:not(.whats-float), .plan, .siblings, .faq summary, input, select, .kids__add, .hero__sound');
+    let showTimer;
+    const collides = () => {
+      const f = floatBtn.getBoundingClientRect();
+      const pad = 8;
+      return important.some((el) => {
+        const r = el.getBoundingClientRect();
+        return r.width && r.left < f.right + pad && r.right > f.left - pad && r.top < f.bottom + pad && r.bottom > f.top - pad;
+      });
+    };
+    function checkFloat() {
+      const hide = zones.size > 0 || collides();
+      clearTimeout(showTimer);
+      if (hide) floatBtn.classList.add('is-hidden');
+      else showTimer = setTimeout(() => floatBtn.classList.remove('is-hidden'), 120);
+    }
+    let floatTick = false;
+    window.addEventListener('scroll', () => {
+      if (floatTick) return;
+      floatTick = true;
+      requestAnimationFrame(() => { floatTick = false; checkFloat(); });
+    }, { passive: true });
+    window.addEventListener('resize', checkFloat);
+    checkFloat();
+  }
 
   /* ---------- Planos → pré-seleciona no formulário ---------- */
   const planSelect = $('#f-plano');
